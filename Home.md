@@ -1,7 +1,7 @@
 Welcome to the linkpad wiki!
 
 Todo
-* Creation and saving of notes
+* -Creation and saving of notes-
 * Editing notes
 * Tag bar, show all known tags and filter option
 * Focus/tag. If focusing on tag, all new tags automatically get this tag (others are hidden)
